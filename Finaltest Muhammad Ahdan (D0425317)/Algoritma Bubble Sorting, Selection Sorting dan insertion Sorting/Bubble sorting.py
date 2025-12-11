@@ -1,0 +1,14 @@
+# Nama: Muhammad Ahdan
+# Nim: D0425317
+# Kelas: B Sistem Informasi
+
+def bubble_sort(arr):
+    n = len(arr)
+    for i in range(n):
+        for j in range(0, n - i - 1):
+            if arr[j] > arr[j + 1]:
+                arr[j], arr[j + 1] = arr[j + 1], arr[j]
+
+arr = [10, 8, 13, 9, 7]
+bubble_sort(arr)
+print("Bubble Sort:", arr)
